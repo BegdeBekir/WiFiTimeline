@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wifitimeline"
+version = "1.0.0"
+description = "When did that access point appear, when did the corporate AP go silent, when did a client leave and where did it go? Turn a capture into an event log."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "BegdeBekir"}]
+keywords = ["pentest", "security", "network", "wifi", "timeline", "incident-response", "forensics", "wireless"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/BegdeBekir/WiFiTimeline"
+Issues = "https://github.com/BegdeBekir/WiFiTimeline/issues"
+
+[project.scripts]
+wifitimeline = "wifitimeline.cli:main"
+
+[tool.setuptools]
+packages = ["wifitimeline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
