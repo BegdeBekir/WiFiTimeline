@@ -4,6 +4,10 @@
 
 **When did that access point appear, when did the corporate AP go silent, when did a client leave and where did it go? Turn a capture into an event log.**
 
+![WiFiTimeline — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 For an incident or a long survey the question is often *when*. WiFiTimeline reads a capture (or listens) and lists, in
 order:
 
